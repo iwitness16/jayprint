@@ -149,6 +149,7 @@ export function Footer() {
           <div className="footer-col footer-about">
             <h4>About</h4>
             <p><strong>Company:</strong> JayPrint</p>
+            <p><strong>Phone:</strong> +1-312-576-0671</p>
             <p><strong>WhatsApp:</strong> +1 (402) 871-4160</p>
             <p><strong>Telegram:</strong> @Jayprint10</p>
             <p><strong>Email:</strong> jayprint67@gmail.com</p>
