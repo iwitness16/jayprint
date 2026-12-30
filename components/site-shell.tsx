@@ -3,8 +3,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
 
-const WA_NUMBER  = '14028714160'
-const WA_DISPLAY = '+1 (402) 871-4160'
+const WA_NUMBER  = '13125760671'
+const WA_DISPLAY = '+1-312-576-0671'
 const TG_USER    = '@Jayprint10'
 const TG_HREF    = 'https://t.me/Jayprint10'
 const MAIL       = 'jayprint67@gmail.com'
@@ -150,7 +150,7 @@ export function Footer() {
             <h4>About</h4>
             <p><strong>Company:</strong> JayPrint</p>
             <p><strong>Phone:</strong> +1-312-576-0671</p>
-            <p><strong>WhatsApp:</strong> +1 (402) 871-4160</p>
+            <p><strong>WhatsApp:</strong> +1-312-576-0671</p>
             <p><strong>Telegram:</strong> @Jayprint10</p>
             <p><strong>Email:</strong> jayprint67@gmail.com</p>
             <div className="footer-social">

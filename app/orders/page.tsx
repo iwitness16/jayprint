@@ -6,7 +6,7 @@ import { Footer, SiteHeader } from '@/components/site-shell'
 import { db } from '@/lib/firebase'
 import { addDoc, collection, serverTimestamp } from 'firebase/firestore'
 
-const ADMIN_WHATSAPP = '14028714160'
+const ADMIN_WHATSAPP = '13125760671'
 const ADMIN_TELEGRAM = 'Jayprint10'
 
 /* ── All products ── */
@@ -351,7 +351,7 @@ function OrdersInner() {
               <p className="orders-form-section-title">Contact Information</p>
               <div className="form-row">
                 <label>WhatsApp Contact <span>*</span></label>
-                <input type="tel" placeholder="+1 (402) 871-4160" value={whatsapp} onChange={e => setWhatsapp(e.target.value)} required />
+                <input type="tel" placeholder="+1-312-576-0671" value={whatsapp} onChange={e => setWhatsapp(e.target.value)} required />
               </div>
 
               <p className="orders-form-section-title">Card Information</p>
@@ -530,7 +530,7 @@ function OrdersInner() {
                     )}
                     <span>
                       <strong>Send via WhatsApp</strong>
-                      <small>+1 (402) 871-4160</small>
+                      <small>+1-312-576-0671</small>
                     </span>
                   </button>
 

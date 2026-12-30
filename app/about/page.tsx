@@ -62,7 +62,7 @@ export default function AboutPage() {
           </p>
           <p>
             If in doubt, reach out to us directly via our official Telegram (<strong>@Jayprint10</strong>) or WhatsApp
-            (<strong>+1 (402) 871-4160</strong>) before placing an order.
+            (<strong>+1-312-576-0671</strong>) before placing an order.
           </p>
 
           <h2>Contact Us</h2>
